@@ -38,7 +38,7 @@ I work remotely with clients in any time zone, and I care most about clean code,
 **LinkedIn:** [linkedin.com/in/hamza-aamir-dev](https://www.linkedin.com/in/hamza-aamir-dev/)
 **Instagram:** [instagram.com/hamza_aamir_dev](https://www.instagram.com/hamza_aamir_dev/)
 **X:** [x.com/hamzaAamir47](https://x.com/hamzaAamir47)
-**Email:** [hamzaamir72007@gmail.com](mailto:hamzaamir72007@gmail.com)
+**Email:** [hamza.aamir.cse@gmail.com](mailto:hamza.aamir.cse@gmail.com)
 
 ---
 
@@ -97,7 +97,7 @@ C# back ends and offline-first Windows apps with SQL Server or SQLite, receipts 
 </tr>
 </table>
 
-Want to talk about your idea? [Message me on Fiverr](https://www.fiverr.com/hamzaamirdev) or [send an email](mailto:hamzaamir72007@gmail.com).
+Want to talk about your idea? [Message me on Fiverr](https://www.fiverr.com/hamzaamirdev) or [send an email](mailto:hamza.aamir.cse@gmail.com).
 
 ---
 
@@ -315,7 +315,7 @@ Have a project in mind or a role to fill? I'd love to hear about it.
 <a href="https://www.fiverr.com/hamzaamirdev"><img src="https://img.shields.io/badge/FIVERR-0a0508?style=for-the-badge&logo=fiverr&logoColor=D4506E" alt="Hire Hamza Aamir on Fiverr"/></a>
 <a href="https://www.linkedin.com/in/hamza-aamir-dev/"><img src="https://img.shields.io/badge/LINKEDIN-0a0508?style=for-the-badge&logo=linkedin&logoColor=D4506E" alt="Hamza Aamir on LinkedIn"/></a>
 <a href="https://github.com/x-hamza47"><img src="https://img.shields.io/badge/GITHUB-0a0508?style=for-the-badge&logo=github&logoColor=D4506E" alt="Hamza Aamir on GitHub"/></a>
-<a href="mailto:hamzaamir72007@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0508?style=for-the-badge&logo=gmail&logoColor=D4506E" alt="Email Hamza Aamir"/></a>
+<a href="mailto:hamza.aamir.cse@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0508?style=for-the-badge&logo=gmail&logoColor=D4506E" alt="Email Hamza Aamir"/></a>
 <br/>
 <a href="https://www.instagram.com/hamza_aamir_dev/"><img src="https://img.shields.io/badge/INSTAGRAM-0a0508?style=for-the-badge&logo=instagram&logoColor=D4506E" alt="Hamza Aamir on Instagram"/></a>
 <a href="https://x.com/hamzaAamir47"><img src="https://img.shields.io/badge/X-0a0508?style=for-the-badge&logo=x&logoColor=D4506E" alt="Hamza Aamir on X"/></a>
